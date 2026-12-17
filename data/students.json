@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Divya Ahire",
+        "course": "MCA",
+        "email": "abc123@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 2,
+        "name": "Amit Sharma",
+        "course": "MCA",
+        "email": "amit@gmail.com",
+        "phone": "9876543210"
+    },
+    {
+        "id": 3,
+        "name": "Payal kor",
+        "course": "BCS",
+        "email": "payal@gmail.com",
+        "phone": "0987654321"
+    },
+    {
+        "id": 4,
+        "name": "Apeksha Shinde",
+        "course": "MBA",
+        "email": "apeksha@gmail.com",
+        "phone": "8767089875"
+    },
+    {
+        "id": 5,
+        "name": "Siddhi Rajput",
+        "course": "MCA",
+        "email": "siddhi@gmail.com",
+        "phone": "2456789009"
+    }
+]
