@@ -19,5 +19,19 @@
         "course": "MCA",
         "email": "siddhi@gmail.com",
         "phone": "2456789009"
+    },
+    {
+        "id": 6,
+        "name": "Divya Ahire",
+        "email": "emily.brown@example.com",
+        "phone": "9579597349",
+        "course": "MCA"
+    },
+    {
+        "id": 7,
+        "name": "Ritu",
+        "email": "ritu123@gmail.com",
+        "phone": "6568763423",
+        "course": "MCA"
     }
 ]
